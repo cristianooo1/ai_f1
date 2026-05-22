@@ -2,7 +2,7 @@
 
 Objectives: 
 1. Classify the circuit and the driver
-2. Predict the tire compound based on corner-exit acceleration (or other information)
+2. Predict the tire compound
 3. Predict the teammate (e.g., Norris vs. Piastri) based on their micro-telemtry
 
 ## Setup

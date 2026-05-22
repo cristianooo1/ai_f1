@@ -24,11 +24,11 @@ def download_entire_season(year=2025):
             try:
                 session = fastf1.get_session(year, round_num, session_num)
                 session.load()
-                print(f"  ✅ SUCCESDULLY loaded: {session.name}")
+                print(f"SUCCESDULLY loaded: {session.name}")
                 
             except Exception as e:
                 error_msg = str(e)
-                print(f"  ❌ FAILED loading session {session_num}. Error: {error_msg}")
+                print(f"FAILED loading session {session_num}. Error: {error_msg}")
                 
                 # check if it is the rate limit error
                 if "500 calls/h" in error_msg:
