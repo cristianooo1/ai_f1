@@ -56,9 +56,7 @@ uv run src/get_data.py
 
 This branch focuses on predicting the tyre compound **(Soft, Medium, or Hard)** of an F1 car using race telemetry and lap-level performance data.
 
-### Methodology
-
-#### Feature Engineering
+### Feature Engineering
 Raw telemetry and lap data are transformed into predictive features through:
 
 **Data Filtering**: Removes wet/intermediate tyre sessions, safety car periods, and pit in/out laps.
@@ -74,7 +72,7 @@ Raw telemetry and lap data are transformed into predictive features through:
 
 **Tyre Degradation Features**: Rolling stint-based statistics that capture gradual performance loss and tyre wear.
 
-#### Model
+### Model
 **Algorithm**: XGBoost Multi-Class Classifier
 
 **Classes**: Hard (0), Medium (1), Soft (2)
@@ -85,13 +83,13 @@ Raw telemetry and lap data are transformed into predictive features through:
 
 **Class Imbalance Handling**: Balanced sample weighting with additional emphasis on the minority Soft tyre class
 
-#### Evaluation
+### Evaluation
 
 Model performance is assessed using:
 - Macro F1-Score
 - Per-class precision, recall, and F1-score
 - Aggregated confusion matrices across all races
 
-#### Explainability
+### Explainability
 
 **SHAP** (SHapley Additive Explanations) is used to identify the telemetry and performance features that most strongly influence tyre compound predictions.
